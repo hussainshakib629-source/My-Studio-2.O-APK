@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SakibStudioPro" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/eco_bg</item>
+        <item name="android:statusBarColor">@color/eco_bg</item>
+        <item name="android:navigationBarColor">@color/eco_bg</item>
+        <item name="colorPrimary">@color/eco_primary</item>
+        <item name="colorPrimaryDark">@color/eco_forest</item>
+        <item name="colorAccent">@color/eco_primary</item>
+    </style>
+</resources>

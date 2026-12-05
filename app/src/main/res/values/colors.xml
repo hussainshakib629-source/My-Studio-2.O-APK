@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eco_bg">#F5F7F2</color>
+    <color name="eco_card">#FFFFFF</color>
+    <color name="eco_primary">#285C45</color>
+    <color name="eco_forest">#163D30</color>
+    <color name="eco_sage">#E7EFE5</color>
+    <color name="eco_text">#26352D</color>
+    <color name="eco_muted">#718078</color>
+    <color name="eco_border">#DDE6DC</color>
+</resources>

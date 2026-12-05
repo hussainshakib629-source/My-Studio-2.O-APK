@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sakib Studio Pro</string>
+    <string name="app_sub">Creative Tools &amp; Studio</string>
+    <string name="offline_title">No Internet Connection</string>
+    <string name="offline_desc">Connect to Wi-Fi or mobile data once so Sakib Studio Pro can sync and cache all 76 studio tools for offline use.</string>
+    <string name="retry_btn">Retry Connection</string>
+</resources>
